@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | JerseyStore</title>
+    <style>
+        :root {
+            --primary-dark: #111827;
+            --accent-color: #f97316;
+            --text-main: #374151;
+            --bg-light: #f3f4f6;
+            --white: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.7;
+        }
+
+        header {
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        header h1 span {
+            color: var(--accent-color);
+        }
+
+        nav a {
+            color: var(--white);
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--accent-color);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.8)), url('hero-jersey.jpg') no-repeat center center/cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            align-items: flex-start;
+        }
+
+        .container .text {
+            flex: 1;
+            min-width: 300px;
+            text-align: justify;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .container .text h3 {
+            color: var(--primary-dark);
+            font-size: 28px;
+            margin-top: 0;
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .container .text b {
+            color: var(--primary-dark);
+            font-size: 18px;
+        }
+
+        .image-gallery {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            min-width: 300px;
+        }
+
+        .image-gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            object-fit: cover;
+        }
+
+        .image-gallery img:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            text-align: center;
+            background: var(--primary-dark);
+            color: var(--white);
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+        footer span {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Jersey<span>Store</span></h1>
+        <nav>
+            <a href="about.html" class="active">About Us</a>
+            <a href="cust_home.php">Catalog</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>About Us</h2>
+    </section>
+
+    <main class="container">
+        <div class="text">
+            <h3>Welcome to JerseyStore</h3>
+            <p>
+                JerseyStore is your ultimate destination for premium sports apparel and football kits. 
+                From the latest season's releases to timeless retro classics, we aim to connect fans 
+                with the colors and crests that represent their passion on and off the pitch.
+            </p>
+            <p>
+                Founded by die-hard sports enthusiasts, we are committed to providing an easy, enjoyable, 
+                and seamless shopping experience for fans everywhere. Whether you are gearing up for matchday 
+                at the stadium or representing your team in the streets, we've got you covered.
+            </p>
+            <p>
+                <b>Authentic Match Kits</b> are exactly what the professionals wear on the field. Designed 
+                 with advanced, lightweight, and moisture-wicking technology, these jerseys feature an athletic, 
+                slim fit. We offer a premium selection of authentic player-issue kits that deliver ultimate 
+                performance and breathability for those who demand the very best.
+            </p>
+            <p>
+                <b>Fan Replicas & Retro Kits</b> are crafted for everyday comfort. Replica jerseys feature a 
+                more relaxed fit and durable embroidered crests, making them perfect for cheering from the stands 
+                or casual wear. Meanwhile, our exclusive Retro Collection brings back iconic designs from historic 
+                seasons, allowing you to relive the glory days and wear football history with pride.
+            </p>
+        </div>
+
+        <div class="image-gallery">
+            <img src="1.jpg" alt="Latest Season Jerseys on Display">
+            <img src="2.webp" alt="Classic Retro Football Kits">
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <span>JerseyStore</span>. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
